@@ -3,10 +3,10 @@
   "name": "untitled-event-2022",
   "kind": "event",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T19:38:16.142281+00:00",
+  "updatedAt": "2026-11-29T12:57:28.364728+00:00",
   "bundleCount": 192,
-  "fileCount": 456,
-  "totalBytes": 313548334,
+  "fileCount": 529,
+  "totalBytes": 746190084,
   "files": [
     {
       "path": "event_beyond_2022/logo/logo.png",
@@ -3655,6 +3655,444 @@
       "size": 328117,
       "width": 1224,
       "height": 744
+    },
+    {
+      "path": "event_beyond_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_beyond_2022/bgm",
+      "sha256": "4de63842f6b4da75ab7ab5880f44c743ad7e422a0978ecb03465a017f38004c9",
+      "size": 404
+    },
+    {
+      "path": "event_beyond_2022/bgm/event_beyond_2022_top.wav",
+      "bundleName": "event/event_beyond_2022/bgm",
+      "sha256": "b2be9f23d6fdd51e5a07f3562f179c7a898afefcdbe4107b6af45d7359a8c4f1",
+      "size": 11965140
+    },
+    {
+      "path": "event_blue_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_blue_2022/bgm",
+      "sha256": "bac458cdc1c8304699be54ab82f869d89b98b15d71b53fe8988e04befb082838",
+      "size": 400
+    },
+    {
+      "path": "event_blue_2022/bgm/event_blue_2022_top.wav",
+      "bundleName": "event/event_blue_2022/bgm",
+      "sha256": "8c59e3d4b9d331666715ed068bb140ef70d5bcf5fa55d5807df07852396ff980",
+      "size": 7696880
+    },
+    {
+      "path": "event_canvas_2022/bgm/event_canvas_2022_top.wav",
+      "bundleName": "event/event_canvas_2022/bgm",
+      "sha256": "58b9d7b095bff77d518e4438f36e6fcc44209d70faf30473a0ac67bb8effd156",
+      "size": 8937056
+    },
+    {
+      "path": "event_canvas_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_canvas_2022/bgm",
+      "sha256": "8e60acb5971f061a7d46445520d5d0deaff377f7eaa7d731d41c3a5090dc65ae",
+      "size": 404
+    },
+    {
+      "path": "event_castspell_2022/bgm/event_castspell_2022_top.wav",
+      "bundleName": "event/event_castspell_2022/bgm",
+      "sha256": "e6987e9a09168e310a28bbc79268e5f5d0deba1bb7960c749b707a3a56511da9",
+      "size": 7228244
+    },
+    {
+      "path": "event_castspell_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_castspell_2022/bgm",
+      "sha256": "81f171b10873e6520a32081660276eabbd808c69a978848686bef59efa3973fb",
+      "size": 410
+    },
+    {
+      "path": "event_cheerteam_2022/bgm/event_cheerteam_2022_top.wav",
+      "bundleName": "event/event_cheerteam_2022/bgm",
+      "sha256": "3914133650ba415b059c47bdcec9d96bcb722073d4aa60257af14795a0f1ac55",
+      "size": 12883500
+    },
+    {
+      "path": "event_cheerteam_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_cheerteam_2022/bgm",
+      "sha256": "f8416e5dead1bd76e99854a171a110dcc66938af8b5dbe96121aed2fca9bae8b",
+      "size": 410
+    },
+    {
+      "path": "event_curtaincall_2022/bgm/event_curtaincall_2022_top.wav",
+      "bundleName": "event/event_curtaincall_2022/bgm",
+      "sha256": "2d01e7bd24347c54502ef3b4620c82b81ea603ce30239ffeb05c6dd73789b52a",
+      "size": 20740164
+    },
+    {
+      "path": "event_curtaincall_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_curtaincall_2022/bgm",
+      "sha256": "0ee210e6830c34e78dfbf4c53d92c5c5c4c3dbdcd5fb8d3f84eaa4e6eda9ea52",
+      "size": 414
+    },
+    {
+      "path": "event_cyber_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_cyber_2022/bgm",
+      "sha256": "d511dae117449ba1f87c438f782ecfe60eb7d11989709f3dcc1751fac96a97af",
+      "size": 402
+    },
+    {
+      "path": "event_cyber_2022/bgm/event_cyber_2022_top.wav",
+      "bundleName": "event/event_cyber_2022/bgm",
+      "sha256": "46abf3c8c63080bc9ef6f5bb459095ba0818eee9c66f8083df77f803cfb3a8f8",
+      "size": 16531208
+    },
+    {
+      "path": "event_echo_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_echo_2022/bgm",
+      "sha256": "64dbc9b1f998c9beb5af28c5e537041d5413e45b9314dc4c78225509c084b944",
+      "size": 400
+    },
+    {
+      "path": "event_echo_2022/bgm/event_echo_2022_top.wav",
+      "bundleName": "event/event_echo_2022/bgm",
+      "sha256": "581dc6356478c811154b828bdcd19b11bc319215063295ed202d3ef17ea32abb",
+      "size": 12030000
+    },
+    {
+      "path": "event_faith_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_faith_2022/bgm",
+      "sha256": "b35cebe5a97175a804a8f73f9742cbc5d3f83aed9ba816c7111989725bb66cb4",
+      "size": 402
+    },
+    {
+      "path": "event_faith_2022/bgm/event_faith_2022_top.wav",
+      "bundleName": "event/event_faith_2022/bgm",
+      "sha256": "31194d8e6e98b9a4bc9b5154e3f50ce441b0ca10bd900548498651a661b59547",
+      "size": 9807204
+    },
+    {
+      "path": "event_festival_2022/bgm/event_festival_2022_top.wav",
+      "bundleName": "event/event_festival_2022/bgm",
+      "sha256": "46db1899140c539f326c6a34aea646a06a3461fe269008a4997b0e7acd089b66",
+      "size": 19808408
+    },
+    {
+      "path": "event_festival_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_festival_2022/bgm",
+      "sha256": "e42cabbf643e3f7fdaa154de6c86d5c173058fd470774934a6d978e146d10e27",
+      "size": 408
+    },
+    {
+      "path": "event_happiness_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_happiness_2022/bgm",
+      "sha256": "9821d4e69a1580c1f1879e3ecfedfd8e1e527e91d7ed3f072f5e869e7d3c85dd",
+      "size": 588
+    },
+    {
+      "path": "event_happiness_2022/bgm/event_happiness_2022_top.wav",
+      "bundleName": "event/event_happiness_2022/bgm",
+      "sha256": "f78ddf47ad8655c894a90892d93466db45741072f8141d5210e972227e970b5e",
+      "size": 14653820
+    },
+    {
+      "path": "event_happiness_2022/bgm/event_besideyou_2021_top.wav",
+      "bundleName": "event/event_happiness_2022/bgm",
+      "sha256": "8d4467cf0b35d2bccefa28a8e1e10fd9337daeff354080f9468a1c7234e17e70",
+      "size": 7598856
+    },
+    {
+      "path": "event_island_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_island_2022/bgm",
+      "sha256": "5d2c1e4bd6e18715ed71b78b1e353c58c180122918972536aeee93bc2c35c475",
+      "size": 404
+    },
+    {
+      "path": "event_island_2022/bgm/event_island_2022_top.wav",
+      "bundleName": "event/event_island_2022/bgm",
+      "sha256": "b92f3d0a78eff74aa903aa59ee08db4bf2baeb296f5076fcd7cd265c1e45209e",
+      "size": 11988668
+    },
+    {
+      "path": "event_kyudo_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_kyudo_2022/bgm",
+      "sha256": "be64a9012ae1c46e1fd5eea97f5d706e35c6a5b25a09c7c1f6b9fdac15dcdb62",
+      "size": 402
+    },
+    {
+      "path": "event_kyudo_2022/bgm/event_kyudo_2022_top.wav",
+      "bundleName": "event/event_kyudo_2022/bgm",
+      "sha256": "204c1171a0379cf07853ce8dd0f28cbef5abcb33a9c3c74204e913e02ce0a926",
+      "size": 25243588
+    },
+    {
+      "path": "event_legend_2022/bgm/event_legend_2022_top.wav",
+      "bundleName": "event/event_legend_2022/bgm",
+      "sha256": "ae8cb2d8295eda5915220ff73907a8a8fb74b5afd8d9118ecab6f47639118bd6",
+      "size": 9008596
+    },
+    {
+      "path": "event_legend_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_legend_2022/bgm",
+      "sha256": "d662eb768efb41ead21a6acb1fb411136a3d0c76eb1357e9d575bf76aec76c10",
+      "size": 404
+    },
+    {
+      "path": "event_maigo_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_maigo_2022/bgm",
+      "sha256": "c6f64d12f0b3e4206f51ec03b6c0d406d65cc1017343cb4ec248ef15626501d9",
+      "size": 402
+    },
+    {
+      "path": "event_maigo_2022/bgm/event_maigo_2022_top.wav",
+      "bundleName": "event/event_maigo_2022/bgm",
+      "sha256": "0252566356300b6db9d7f4b0b3486ea2d1363438021ed6c949a5c82ad01aa304",
+      "size": 8934772
+    },
+    {
+      "path": "event_memories_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_memories_2022/bgm",
+      "sha256": "230cd49ef0758b02c23177b53ba28b54a880a2e91d12ec5e77a095051877af17",
+      "size": 408
+    },
+    {
+      "path": "event_memories_2022/bgm/event_memories_2022_top.wav",
+      "bundleName": "event/event_memories_2022/bgm",
+      "sha256": "9d4eb18e518ed8f6271ed364f1eeecab0328c4757b5cb34b90876fd13427c290",
+      "size": 11876364
+    },
+    {
+      "path": "event_nikkori_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_nikkori_2022/bgm",
+      "sha256": "ac7899861d8e7a78913ad5a384fb9a4d9aebfd828cc3cd4aac3b429dbef881d2",
+      "size": 406
+    },
+    {
+      "path": "event_nikkori_2022/bgm/event_nikkori_2022_top.wav",
+      "bundleName": "event/event_nikkori_2022/bgm",
+      "sha256": "fd329fb769396a815d770a1d226092a33b4fabf68c64106dd920be0dfab66219",
+      "size": 8466336
+    },
+    {
+      "path": "event_noseek_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_noseek_2022/bgm",
+      "sha256": "0c9d32ce9bbd408ede1022e8282b47e514ce761c65debe6dbc7e48a5fd0045a7",
+      "size": 404
+    },
+    {
+      "path": "event_noseek_2022/bgm/event_noseek_2022_top.wav",
+      "bundleName": "event/event_noseek_2022/bgm",
+      "sha256": "16e7f0b0125c72c834c0d086e0ced0a38b7684e7219c205ac1d27b1104078228",
+      "size": 8356892
+    },
+    {
+      "path": "event_painful_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_painful_2022/bgm",
+      "sha256": "f8ea6c43290d31a931120d480493e3c4063834cbdade5c6a1fa5016d64822e22",
+      "size": 406
+    },
+    {
+      "path": "event_painful_2022/bgm/event_painful_2022_top.wav",
+      "bundleName": "event/event_painful_2022/bgm",
+      "sha256": "9d29bd9c4f8741281a33c05e9f8543ca6ba0f2b23068538cadf0de213058a633",
+      "size": 7528912
+    },
+    {
+      "path": "event_peaky_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_peaky_2022/bgm",
+      "sha256": "0e5da29487f1cf006cc851a58ad3024b2fe37a0d5e0eda9f79ec539e9916e6f8",
+      "size": 402
+    },
+    {
+      "path": "event_peaky_2022/bgm/event_peaky_2022_top.wav",
+      "bundleName": "event/event_peaky_2022/bgm",
+      "sha256": "55a41fcc1454c7d23ffb68a706a183a5f1232a1703f1911d1430be776ada520e",
+      "size": 6257960
+    },
+    {
+      "path": "event_prayer_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_prayer_2022/bgm",
+      "sha256": "8f5ba845951aea1d8bef12115deeb24bae0a057a1046e8745903f4d348a6f17a",
+      "size": 404
+    },
+    {
+      "path": "event_prayer_2022/bgm/event_prayer_2022_top.wav",
+      "bundleName": "event/event_prayer_2022/bgm",
+      "sha256": "90ffb17228bc9ed1f6507f7a9be534f7e7574668498e23d8d97b059846cca560",
+      "size": 12920332
+    },
+    {
+      "path": "event_rainbow_2022/bgm/event_rainbow_2022_top.wav",
+      "bundleName": "event/event_rainbow_2022/bgm",
+      "sha256": "f0e915de20e2af85468092bbda1bc797cb7eee2d38bda710b68a67698ef5bf21",
+      "size": 13270436
+    },
+    {
+      "path": "event_rainbow_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_rainbow_2022/bgm",
+      "sha256": "79d7d99624bcc3023a002560952afbe504f8a79aa3de29727d91e1fcf9392a58",
+      "size": 406
+    },
+    {
+      "path": "event_ribbon_2022/bgm/event_ribbon_2022_top.wav",
+      "bundleName": "event/event_ribbon_2022/bgm",
+      "sha256": "241dcfb434fda4e086a2b30aa05dec7578206404edd26829e9a57806530e0e1b",
+      "size": 9522804
+    },
+    {
+      "path": "event_ribbon_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_ribbon_2022/bgm",
+      "sha256": "15b8060fd2da1141d71c6f87f9d55c8ffeef85569d1a43b448452ecd26f19106",
+      "size": 404
+    },
+    {
+      "path": "event_sakura_2022/bgm/event_sakura_2022_top.wav",
+      "bundleName": "event/event_sakura_2022/bgm",
+      "sha256": "0d27063523242d94057349908c2f7f6b2b2ccf5c4efdc9b14d531b4cda500cbc",
+      "size": 16979336
+    },
+    {
+      "path": "event_sakura_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_sakura_2022/bgm",
+      "sha256": "625b5f682c220e64217bb8e89b5a3b784e441b32498bc20959a4dccc7960766c",
+      "size": 404
+    },
+    {
+      "path": "event_scream_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_scream_2022/bgm",
+      "sha256": "5a308368602db440fa5f2d3af983ad7db3e16f1958ddff6b0fa57a43b93a2e82",
+      "size": 404
+    },
+    {
+      "path": "event_scream_2022/bgm/event_scream_2022_top.wav",
+      "bundleName": "event/event_scream_2022/bgm",
+      "sha256": "fb0a9b8328f16d9033252477ad77c0548a9105e55c8caf5b7fd0b5d8b7fdb4e5",
+      "size": 15808860
+    },
+    {
+      "path": "event_sports_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_sports_2022/bgm",
+      "sha256": "092b62c21e55094b1067208e3e23d7826c7242dd6fd37f963b42d07003a61636",
+      "size": 404
+    },
+    {
+      "path": "event_sports_2022/bgm/event_sports_2022_top.wav",
+      "bundleName": "event/event_sports_2022/bgm",
+      "sha256": "74f38319f13e677d257da7b8ceb90071d0dbccc826db2b6efe79f7b1b42df1d6",
+      "size": 10820860
+    },
+    {
+      "path": "event_star_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_star_2022/bgm",
+      "sha256": "1f1f69db584f3773547c7f9d47349e4130bbdbb3dfec53e46cb40b537d605065",
+      "size": 400
+    },
+    {
+      "path": "event_star_2022/bgm/event_star_2022_top.wav",
+      "bundleName": "event/event_star_2022/bgm",
+      "sha256": "a16bc882a870944376c7c29d820a71f167c1c476b400331ff732affab14377c9",
+      "size": 9920648
+    },
+    {
+      "path": "event_tale_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_tale_2022/bgm",
+      "sha256": "d947a006b3e1b5534c2e83c09b6d1dca9d45d640d5c690e6680055f9f8edbfb0",
+      "size": 400
+    },
+    {
+      "path": "event_tale_2022/bgm/event_tale_2022_top.wav",
+      "bundleName": "event/event_tale_2022/bgm",
+      "sha256": "0c54f3358cd06ac8e6236a41f969331bb95620e9aaa73fc6191d221a9fa1e110",
+      "size": 9924928
+    },
+    {
+      "path": "event_then_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_then_2022/bgm",
+      "sha256": "e1d8eb456dc6420db5053900a35825dcd3952c64f256c818a1ec4d6190b4c798",
+      "size": 400
+    },
+    {
+      "path": "event_then_2022/bgm/event_then_2022_top.wav",
+      "bundleName": "event/event_then_2022/bgm",
+      "sha256": "60750e33a1bc3a25410368235977ff6c772c61ed78bb9ba674a9b07f00bb0d0b",
+      "size": 9026144
+    },
+    {
+      "path": "event_tricolo_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_tricolo_2022/bgm",
+      "sha256": "da34e8e4a65399cf0951184a567439733cba45a62e01de08e13ef208905269c6",
+      "size": 406
+    },
+    {
+      "path": "event_tricolo_2022/bgm/event_tricolo_2022_top.wav",
+      "bundleName": "event/event_tricolo_2022/bgm",
+      "sha256": "589b175bbd73e784d5fc891f94b8d3062dca343c82d80807dd11edc53825a01d",
+      "size": 10744524
+    },
+    {
+      "path": "event_unity_2022/bgm/event_unity_2022_top.wav",
+      "bundleName": "event/event_unity_2022/bgm",
+      "sha256": "21d2ecef22ca31acb730dcf8e9053594adf77a0ff9170e08d8c9a63212c521d4",
+      "size": 8933040
+    },
+    {
+      "path": "event_unity_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_unity_2022/bgm",
+      "sha256": "4aaf11b0d760e67324c9f7d32926ea1ed5a9a0904113684a51a77be6f39991ab",
+      "size": 402
+    },
+    {
+      "path": "event_valentine_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_valentine_2022/bgm",
+      "sha256": "9105b2c5522319208fe39d8237d89e45122115d08759422b665aaec57a758ac5",
+      "size": 410
+    },
+    {
+      "path": "event_valentine_2022/bgm/event_valentine_2022_top.wav",
+      "bundleName": "event/event_valentine_2022/bgm",
+      "sha256": "8d9d017e21f19e56136cb38477b9ef3bc4575479bf42797bdf5416678d13b9af",
+      "size": 15731244
+    },
+    {
+      "path": "event_walk_2022/bgm/event_walk_2022_top.wav",
+      "bundleName": "event/event_walk_2022/bgm",
+      "sha256": "f3715ec33f9f0730cf52b1bccf7407ab2c3b48bad221f135f0cdd66a56c1de21",
+      "size": 9560092
+    },
+    {
+      "path": "event_walk_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_walk_2022/bgm",
+      "sha256": "5fbaefcfdf3b8a8c04599ba5d4e40e612f159e8b558a58cc24a1e3f91119892e",
+      "size": 400
+    },
+    {
+      "path": "event_way_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_way_2022/bgm",
+      "sha256": "5f9ae5a7fcd6d18a60ec76e3f93f5a1c37d47d2304c27c3955b888c3c7e7e89e",
+      "size": 398
+    },
+    {
+      "path": "event_way_2022/bgm/event_way_2022_top.wav",
+      "bundleName": "event/event_way_2022/bgm",
+      "sha256": "941662ce4da860e1ebcd43068087fc21c0d1661859ab863a6fc4e079967b0803",
+      "size": 7361224
+    },
+    {
+      "path": "event_whiteday_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_whiteday_2022/bgm",
+      "sha256": "3b833436efcfcdeaac9dde87cb8a1896864b575ff2806dd2f904f951fb5d6899",
+      "size": 408
+    },
+    {
+      "path": "event_whiteday_2022/bgm/event_whiteday_2022_top.wav",
+      "bundleName": "event/event_whiteday_2022/bgm",
+      "sha256": "40fd9f328f44d1c6b78f570551efaeef513de8aee0e93ce23a6f063ba31eb7b5",
+      "size": 15177260
+    },
+    {
+      "path": "event_wish_2022/bgm/event_wish_2022_top.wav",
+      "bundleName": "event/event_wish_2022/bgm",
+      "sha256": "aef7195236dce87b8f81f7fde53b264b60b32badcb5bdca21ff9b56f9a6c1a1a",
+      "size": 9382720
+    },
+    {
+      "path": "event_wish_2022/bgm/SoundBundleBuildData.json",
+      "bundleName": "event/event_wish_2022/bgm",
+      "sha256": "b1073f55dc8a2399826a3daeccd6d34ef955f834d085bd52bf8417c05130189c",
+      "size": 400
     }
   ],
   "bundles": [
